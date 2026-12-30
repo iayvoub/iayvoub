@@ -1,0 +1,14 @@
+{
+  "name": "github-profile",
+  "private": true,
+  "type": "module",
+  "description": "Generates the SVGs used by the profile README.",
+  "scripts": {
+    "generate": "node --experimental-strip-types scripts/generate.ts",
+    "type-check": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.8.0"
+  }
+}
